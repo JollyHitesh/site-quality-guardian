@@ -86,7 +86,9 @@ function collectInPage({viewportWidth, primaryPattern}) {
   for (const el of all) {
     const own = clean([...el.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join(' '));
     if (own.length < 3 || !visible(el)) continue;
-    const size = parseFloat(getComputedStyle(el).fontSize);
+    // SVG font sizes are in the graphic's user units; scale them to what is drawn on screen.
+    const scale = el instanceof SVGGraphicsElement ? Math.abs(el.getScreenCTM()?.d || 1) : 1;
+    const size = parseFloat(getComputedStyle(el).fontSize) * scale;
     if (size < 12) {
       smallTextCount++;
       if (smallText.length < 6) smallText.push({text: own.slice(0, 50), fontSize: size, element: describe(el)});

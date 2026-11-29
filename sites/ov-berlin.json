@@ -54,23 +54,25 @@
   "deviceOverrides": {
     "mobile": {
       "filters": [
-        "Tonight",
         "Tomorrow",
         "Weekend",
+        "Tonight",
         "English",
         "German subtitles (OmU)",
         "English subtitles (OmeU)",
-        "Mitte",
         "Evening"
       ],
       "views": [
+        "List",
         "Cards",
         "Map",
         "Week"
       ],
       "safeButtons": [
         "Filters",
-        "View: list"
+        "View: list",
+        "Done",
+        "Close filters"
       ]
     }
   },
