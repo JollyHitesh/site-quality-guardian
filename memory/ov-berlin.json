@@ -1,8 +1,8 @@
 {
  "schemaVersion": 2,
  "site": "ov-berlin",
- "runs": 4,
- "lastRun": "2026-11-29T11:06:03.622Z",
+ "runs": 5,
+ "lastRun": "2026-11-29T15:48:37.376Z",
  "history": [
   {
    "at": "2026-11-08T13:12:37.568Z",
@@ -118,12 +118,35 @@
     "FAILURE": 0,
     "INCOMPLETE": 2
    }
+  },
+  {
+   "at": "2026-11-29T15:48:37.376Z",
+   "mode": "intelligent",
+   "status": "COMPLETED_WITH_LIMITATIONS",
+   "actions": 59,
+   "states": 26,
+   "open": {
+    "P0": 0,
+    "P1": 3,
+    "P2": 4,
+    "P3": 4
+   },
+   "newFindings": 6,
+   "regressions": 1,
+   "transient": 0,
+   "showtimes": "MISMATCHES_FOUND",
+   "aiCalls": 9,
+   "lcpMs": 1264,
+   "goals": {
+    "total": 2,
+    "SUCCESS": 0,
+    "FAILURE": 0,
+    "INCOMPLETE": 2
+   }
   }
  ],
  "coverage": {
   "controls": {
-   "mobile|button|weekend": 1,
-   "mobile|button|map": 1,
    "mobile|button|cards": 1,
    "mobile|button|week": 1,
    "mobile|button|close filters": 1,
@@ -209,7 +232,6 @@
    "mobile|link|english cinema berlin": 1,
    "mobile|link|omeu movies": 1,
    "mobile|link|ov kino berlin": 1,
-   "mobile-small|button|filters": 1,
    "mobile-small|button|view: list": 1,
    "mobile-small|link|mitte": 1,
    "mobile-small|button|english subtitles (omeu)": 1,
@@ -227,7 +249,35 @@
    "desktop|link|all screenings": 1,
    "desktop|link|all cinemas": 1,
    "desktop|link|browse all berlin ov screenings →": 1,
-   "mobile|button|open navigation menu": 2,
+   "mobile|link|movies by language": 1,
+   "mobile|link|english movies 54 films andre rieu's 2026 christmas concert let it sno": 1,
+   "mobile|link|today's screenings →": 1,
+   "mobile|link|french movies 5 films ghost song · minotaurus · parallele leben + 2 mo": 1,
+   "mobile|link|omu screenings →": 1,
+   "mobile|link|spanish movies 6 films 8 · chicas tristes · death has no master + 3 mo": 1,
+   "mobile|link|omeu screenings →": 1,
+   "mobile|link|japanese movies 4 films battle royale: batoru rowaiaru · hana-bi · ren": 1,
+   "mobile|link|browse all screenings →": 1,
+   "mobile|link|blog": 1,
+   "mobile|link|about": 1,
+   "mobile|link|impressum": 1,
+   "mobile|searchbox|try \"english sunday\" or \"omu mitte\"…": 1,
+   "mobile|button|list": 1,
+   "mobile-small|button|tomorrow": 1,
+   "mobile-small|button|week": 1,
+   "mobile-small|button|open navigation menu": 1,
+   "mobile-small|button|close filters": 1,
+   "mobile-small|button|done": 1,
+   "mobile-webkit|button|cards": 1,
+   "mobile-webkit|button|english subtitles (omeu)": 1,
+   "mobile-webkit|button|evening": 1,
+   "mobile-webkit|link|/movies/:slug": 1,
+   "mobile-webkit|link|more original-language movies →": 1,
+   "mobile-webkit|link|more english films →": 1,
+   "desktop|button|tonight": 1,
+   "desktop|link|ov screenings →": 1,
+   "mobile|button|map": 2,
+   "mobile-small|button|filters": 2,
    "mobile|button|what does this mean?": 2,
    "mobile|button|show calendar": 2,
    "mobile|link|/cinemas/:slug": 2,
@@ -236,36 +286,39 @@
    "desktop|button|switch to list view": 2,
    "desktop|button|switch to cards view": 2,
    "desktop|button|switch to map view": 2,
+   "mobile|button|today": 2,
+   "mobile|button|weekend": 3,
+   "mobile|button|open navigation menu": 3,
    "desktop|button|english audio": 3,
-   "mobile|button|view: list": 3,
    "mobile|button|german subtitles (omu)": 3,
    "mobile|link|browse current screenings": 3,
-   "mobile|button|filters": 4,
+   "mobile|button|view: list": 4,
    "mobile|button|english": 4,
    "mobile|button|evening": 4,
+   "mobile|button|filters": 5,
    "mobile|button|mitte": 5,
    "mobile|link|/movies/:slug": 6,
-   "mobile|button|tonight": 6,
+   "mobile|button|tonight": 7,
    "mobile|button|english subtitles (omeu)": 8
   },
   "paths": {
-   "/": 4,
+   "/": 5,
    "/movies/sundays": 1,
    "/cinemas/hackesche-hoefe-kino": 1,
    "/cinemas": 4,
-   "/guide": 2,
-   "/blog": 2,
+   "/guide": 3,
+   "/blog": 3,
    "/datenschutz": 2,
-   "/english-movies-berlin": 4,
+   "/english-movies-berlin": 5,
    "/english-movies-berlin-today": 2,
    "/movies/naza": 2,
    "/cinemas/acud-kino": 2,
    "/movies/minotaurus": 1,
    "/cinemas/neues-off": 1,
    "/ov-movies-berlin": 2,
-   "/ov-kino-berlin": 2,
-   "/omu-kino-berlin": 2,
-   "/omeu-movies-berlin": 2,
+   "/ov-kino-berlin": 3,
+   "/omu-kino-berlin": 3,
+   "/omeu-movies-berlin": 3,
    "/originalfassung-kino-berlin": 2,
    "/guide/what-is-ov": 3,
    "/ov-kino-mitte": 3,
@@ -273,18 +326,26 @@
    "/cinemas/alhambra": 1,
    "/movies/lgen-ber-meine-mutter": 1,
    "/cinemas/bware-ladenkino": 1,
-   "/guide/ov-cinemas-berlin": 1,
+   "/guide/ov-cinemas-berlin": 2,
    "/guardian-ux-probe-not-a-real-page": 1,
    "/movies/saint-nicholas-and-the-lost-letter-ukr-omeu": 1,
    "/cinemas/cinestar-cubix": 1,
    "/guide/omu-kino-berlin": 1,
-   "/movies-by-language": 1,
-   "/about": 1,
-   "/impressum": 1,
-   "/movies/die-tribute-von-panem-sunrise-on-the-reaping": 1,
+   "/movies-by-language": 2,
+   "/about": 2,
+   "/impressum": 2,
+   "/movies/die-tribute-von-panem-sunrise-on-the-reaping": 2,
    "/cinemas/cinemaxx-potsdamer-platz": 1,
    "/movies/wiener-blues-the-loneliest-man-in-town": 1,
-   "/cinemas/astor-film-lounge": 1
+   "/cinemas/astor-film-lounge": 1,
+   "/movies/la-bola-negra": 1,
+   "/cinemas/il-kino": 1,
+   "/french-movies-berlin": 1,
+   "/spanish-movies-berlin": 1,
+   "/japanese-movies-berlin": 1,
+   "/movies/eternity": 1,
+   "/cinemas/cinestar-kulturbrauerei": 1,
+   "/cinemas/astra-filmpalast": 1
   }
  },
  "states": {
@@ -323,7 +384,7 @@
   "/datenschutz#61a0896657": 1,
   "/cinemas#0eab9bb2e5": 3,
   "/ov-kino-mitte#3d65cb9742": 3,
-  "/english-movies-berlin#1ef49aecdc": 3,
+  "/english-movies-berlin#1ef49aecdc": 4,
   "/movies/:slug#e1a1300dad": 1,
   "/#b31e6a77bc": 1,
   "/#49250ea90d": 1,
@@ -345,8 +406,8 @@
   "/#1ac97db3b9": 1,
   "/english-movies-berlin-today#36e738f864": 1,
   "/ov-kino-berlin#4c0347d237": 1,
-  "/omu-kino-berlin#324967915a": 1,
-  "/omeu-movies-berlin#3e19b67351": 1,
+  "/omu-kino-berlin#324967915a": 2,
+  "/omeu-movies-berlin#3e19b67351": 2,
   "/originalfassung-kino-berlin#ee2129592e": 1,
   "/ov-movies-berlin#650cfa16d2": 1,
   "/#4150dc6faa": 1,
@@ -362,7 +423,30 @@
   "/#0aa2c8b5c1": 1,
   "/cinemas/:slug#7aac12e3d0": 1,
   "/guide/:slug#2d4fce3f82": 1,
-  "/cinemas#68d840ddc0": 1
+  "/cinemas#68d840ddc0": 1,
+  "/#a857f936ef": 1,
+  "/#7593887555": 1,
+  "/movies-by-language#2612e011f4": 1,
+  "/french-movies-berlin#25a26e87b0": 1,
+  "/spanish-movies-berlin#ec835749b5": 1,
+  "/japanese-movies-berlin#fb64f40274": 1,
+  "/blog#c54235f97d": 1,
+  "/about#e4cf0cb849": 1,
+  "/impressum#fd2bfc6b7a": 1,
+  "/#90816ac65b": 1,
+  "/#0a1a60bcc6": 1,
+  "/#78d1fe3704": 1,
+  "/#3c1e209932": 1,
+  "/#f49a11fa0c": 1,
+  "/#d06db88d68": 1,
+  "/#d5930cb547": 1,
+  "/#2e47828762": 1,
+  "/#54b169668d": 1,
+  "/#cae61626ca": 1,
+  "/movies/:slug#745bf86ce0": 1,
+  "/#504c0bed5d": 1,
+  "/#b6f5740e7b": 1,
+  "/ov-kino-berlin#966c14d941": 1
  },
  "baselines": {
   "mobile|/#3317925a37": {
@@ -922,26 +1006,30 @@
    "itemCount": [
     4,
     4,
+    4,
     4
    ],
    "textLength": [
     10960,
     10899,
-    12963
+    12963,
+    12118
    ],
    "controlCount": [
     279,
     279,
-    309
+    309,
+    299
    ],
    "headings": {
-    "English movies in Berlin": 3,
-    "Films showing in English today": 3,
-    "Berlin cinemas with English-language screenings": 3,
-    "Browse by district": 3,
-    "Frequently asked questions": 3,
+    "English movies in Berlin": 4,
+    "Films showing in English today": 4,
+    "Berlin cinemas with English-language screenings": 4,
+    "Browse by district": 4,
+    "Frequently asked questions": 4,
     "Original-version screenings today (66)": 2,
-    "Original-version screenings today (81)": 1
+    "Original-version screenings today (81)": 1,
+    "Original-version screenings today (76)": 1
    }
   },
   "mobile|/movies/:slug#e1a1300dad": {
@@ -1372,40 +1460,47 @@
   },
   "mobile|/omu-kino-berlin#324967915a": {
    "itemCount": [
+    4,
     4
    ],
    "textLength": [
-    9385
+    9385,
+    9041
    ],
    "controlCount": [
+    246,
     246
    ],
    "headings": {
-    "OmU Kino Berlin: Originalton mit Untertiteln": 1,
-    "OmU screenings in Berlin today (50)": 1,
-    "Films in OmU today": 1,
-    "Berlin cinemas showing OmU films": 1,
-    "Browse by district": 1,
-    "Frequently asked questions": 1
+    "OmU Kino Berlin: Originalton mit Untertiteln": 2,
+    "OmU screenings in Berlin today (50)": 2,
+    "Films in OmU today": 2,
+    "Berlin cinemas showing OmU films": 2,
+    "Browse by district": 2,
+    "Frequently asked questions": 2
    }
   },
   "mobile|/omeu-movies-berlin#3e19b67351": {
    "itemCount": [
+    4,
     4
    ],
    "textLength": [
-    5810
+    5810,
+    7729
    ],
    "controlCount": [
-    131
+    131,
+    198
    ],
    "headings": {
-    "OmeU Kino Berlin: Original Language with English Subtitles": 1,
+    "OmeU Kino Berlin: Original Language with English Subtitles": 2,
+    "Movies available in OmeU today": 2,
+    "Berlin cinemas showing OmeU films": 2,
+    "Browse by district": 2,
+    "Frequently asked questions": 2,
     "OmeU screenings in Berlin today (1)": 1,
-    "Movies available in OmeU today": 1,
-    "Berlin cinemas showing OmeU films": 1,
-    "Browse by district": 1,
-    "Frequently asked questions": 1
+    "OmeU screenings in Berlin today (26)": 1
    }
   },
   "mobile|/originalfassung-kino-berlin#ee2129592e": {
@@ -1689,33 +1784,360 @@
     "Original-language cinemas in Berlin": 1,
     "BROWSE BY DISTRICT": 1
    }
+  },
+  "mobile|/#a857f936ef": {
+   "itemCount": [
+    35
+   ],
+   "textLength": [
+    8101
+   ],
+   "controlCount": [
+    301
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2
+   }
+  },
+  "mobile|/#7593887555": {
+   "itemCount": [
+    3
+   ],
+   "textLength": [
+    5028
+   ],
+   "controlCount": [
+    149
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2
+   }
+  },
+  "mobile|/movies-by-language#2612e011f4": {
+   "itemCount": [
+    7
+   ],
+   "textLength": [
+    1497
+   ],
+   "controlCount": [
+    36
+   ],
+   "headings": {
+    "Movies by language in Berlin": 1,
+    "Browse by format": 1
+   }
+  },
+  "mobile|/french-movies-berlin#25a26e87b0": {
+   "itemCount": [
+    4
+   ],
+   "textLength": [
+    3004
+   ],
+   "controlCount": [
+    34
+   ],
+   "headings": {
+    "French movies in Berlin": 1,
+    "French-language screenings today (1)": 1,
+    "French films showing in Berlin today": 1,
+    "Cinemas showing French films today": 1,
+    "Frequently asked questions": 1
+   }
+  },
+  "mobile|/spanish-movies-berlin#ec835749b5": {
+   "itemCount": [
+    4
+   ],
+   "textLength": [
+    3690
+   ],
+   "controlCount": [
+    63
+   ],
+   "headings": {
+    "Spanish movies in Berlin": 1,
+    "Spanish-language screenings today (12)": 1,
+    "Spanish films showing in Berlin today": 1,
+    "Cinemas showing Spanish films today": 1,
+    "Frequently asked questions": 1
+   }
+  },
+  "mobile|/japanese-movies-berlin#fb64f40274": {
+   "itemCount": [
+    4
+   ],
+   "textLength": [
+    2869
+   ],
+   "controlCount": [
+    31
+   ],
+   "headings": {
+    "Japanese movies in Berlin": 1,
+    "Japanese-language screenings today (0)": 1,
+    "Frequently asked questions": 1
+   }
+  },
+  "mobile|/blog#c54235f97d": {
+   "itemCount": [
+    3
+   ],
+   "textLength": [
+    1154
+   ],
+   "controlCount": [
+    29
+   ],
+   "headings": {
+    "OV Berlin Blog": 1,
+    "Welcome to OV Berlin": 1
+   }
+  },
+  "mobile|/about#e4cf0cb849": {
+   "itemCount": [
+    4
+   ],
+   "textLength": [
+    2122
+   ],
+   "controlCount": [
+    25
+   ],
+   "headings": {
+    "Berlin’s cinema deserves to be seen — in its own language.": 1,
+    "Something missing? We want to know.": 1
+   }
+  },
+  "mobile|/impressum#fd2bfc6b7a": {
+   "itemCount": [
+    4
+   ],
+   "textLength": [
+    1073
+   ],
+   "controlCount": [
+    23
+   ],
+   "headings": {
+    "Impressum": 1,
+    "Operator": 1,
+    "Contact": 1,
+    "Responsible for editorial content pursuant to § 18 Abs. 2 MStV": 1,
+    "Dispute resolution": 1
+   }
+  },
+  "mobile|/#90816ac65b": {
+   "itemCount": [
+    9
+   ],
+   "textLength": [
+    5770
+   ],
+   "controlCount": [
+    186
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2
+   }
+  },
+  "mobile|/#0a1a60bcc6": {
+   "itemCount": [
+    37
+   ],
+   "textLength": [
+    8356
+   ],
+   "controlCount": [
+    318
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2
+   }
+  },
+  "mobile|/#78d1fe3704": {
+   "itemCount": [
+    3
+   ],
+   "textLength": [
+    4499
+   ],
+   "controlCount": [
+    174
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2
+   }
+  },
+  "mobile-small|/#3c1e209932": {
+   "itemCount": [
+    31
+   ],
+   "textLength": [
+    7632
+   ],
+   "controlCount": [
+    286
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2
+   }
+  },
+  "mobile-small|/#f49a11fa0c": {
+   "itemCount": [
+    7
+   ],
+   "textLength": [
+    26566
+   ],
+   "controlCount": [
+    500
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2
+   }
+  },
+  "mobile-small|/#d06db88d68": {
+   "itemCount": [
+    37
+   ],
+   "textLength": [
+    8441
+   ],
+   "controlCount": [
+    323
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2
+   }
+  },
+  "mobile-small|/#d5930cb547": {
+   "itemCount": [
+    37
+   ],
+   "textLength": [
+    9046
+   ],
+   "controlCount": [
+    378
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2,
+    "Filters": 1
+   }
+  },
+  "mobile-webkit|/#2e47828762": {
+   "itemCount": [
+    37
+   ],
+   "textLength": [
+    9563
+   ],
+   "controlCount": [
+    325
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2,
+    "🎬 OPENING THIS WEEK": 1
+   }
+  },
+  "mobile-webkit|/#54b169668d": {
+   "itemCount": [
+    18
+   ],
+   "textLength": [
+    7302
+   ],
+   "controlCount": [
+    289
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2,
+    "Filters": 1
+   }
+  },
+  "mobile-webkit|/#cae61626ca": {
+   "itemCount": [
+    26
+   ],
+   "textLength": [
+    8122
+   ],
+   "controlCount": [
+    332
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2,
+    "Filters": 1
+   }
+  },
+  "mobile-webkit|/movies/:slug#745bf86ce0": {
+   "itemCount": [
+    7
+   ],
+   "textLength": [
+    3471
+   ],
+   "controlCount": [
+    163
+   ],
+   "headings": {
+    "Die Tribute von Panem - Sunrise on the Reaping": 1,
+    "Upcoming screenings (70)": 1
+   }
+  },
+  "desktop|/#504c0bed5d": {
+   "itemCount": [
+    37
+   ],
+   "textLength": [
+    9538
+   ],
+   "controlCount": [
+    352
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2,
+    "🎬 OPENING THIS WEEK": 1
+   }
+  },
+  "desktop|/#b6f5740e7b": {
+   "itemCount": [
+    26
+   ],
+   "textLength": [
+    8416
+   ],
+   "controlCount": [
+    303
+   ],
+   "headings": {
+    "Original Version Movies in Berlin": 2,
+    "🎬 OPENING THIS WEEK": 1
+   }
+  },
+  "desktop|/ov-kino-berlin#966c14d941": {
+   "itemCount": [
+    4
+   ],
+   "textLength": [
+    7384
+   ],
+   "controlCount": [
+    197
+   ],
+   "headings": {
+    "OV Kino Berlin: Original Language Cinema": 1,
+    "OV screenings in Berlin today (26)": 1,
+    "Movies available in OV today": 1,
+    "Berlin cinemas showing OV films": 1,
+    "Browse by district": 1,
+    "Frequently asked questions": 1
+   }
   }
  },
  "findings": {
-  "primary-tap-target-small-f53dad21": {
-   "title": "Main call-to-action links are under 44px tall on phones",
-   "kind": "primary-tap-target-small",
-   "severity": "P2",
-   "firstSeen": "2026-11-08T15:27:26.621Z",
-   "lastSeen": "2026-11-08T15:43:13.569Z",
-   "resolvedAt": "2026-11-29T11:06:03.622Z",
-   "state": "resolved",
-   "scope": "",
-   "seenRuns": 2,
-   "misses": 2,
-   "regressions": 0,
-   "transients": 0,
-   "bits": "1100",
-   "pages": [
-    "/",
-    "/movies/:slug"
-   ],
-   "devices": [
-    "mobile",
-    "mobile-small",
-    "mobile-webkit"
-   ]
-  },
   "input-zoom-ios-fb1ef67c": {
    "title": "Form fields under 16px make iPhones zoom in on focus",
    "kind": "input-zoom-ios",
@@ -1924,6 +2346,27 @@
     "desktop"
    ]
   },
+  "layout-overflow-bb6aa037": {
+   "title": "Content is wider than the screen, causing sideways scrolling",
+   "kind": "layout-overflow",
+   "severity": "P1",
+   "firstSeen": "2026-11-08T15:27:26.621Z",
+   "lastSeen": "2026-11-08T15:43:13.569Z",
+   "resolvedAt": "2026-11-29T15:48:37.376Z",
+   "state": "resolved",
+   "scope": "",
+   "seenRuns": 2,
+   "misses": 2,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "1100",
+   "pages": [
+    "/"
+   ],
+   "devices": [
+    "mobile-small"
+   ]
+  },
   "state-lost-on-reload-b7ef63ca": {
    "title": "Reloading a filtered page loses the filter",
    "kind": "state-lost-on-reload",
@@ -2000,27 +2443,6 @@
    "pages": [],
    "devices": [
     "mobile"
-   ]
-  },
-  "layout-overflow-bb6aa037": {
-   "title": "Content is wider than the screen, causing sideways scrolling",
-   "kind": "layout-overflow",
-   "severity": "P1",
-   "firstSeen": "2026-11-08T15:27:26.621Z",
-   "lastSeen": "2026-11-08T15:43:13.569Z",
-   "resolvedAt": null,
-   "state": "open",
-   "scope": "",
-   "seenRuns": 2,
-   "misses": 1,
-   "regressions": 0,
-   "transients": 0,
-   "bits": "110",
-   "pages": [
-    "/"
-   ],
-   "devices": [
-    "mobile-small"
    ]
   },
   "accessibility-target-size-3fd910aa": {
@@ -2101,10 +2523,10 @@
    "state": "open",
    "scope": "",
    "seenRuns": 3,
-   "misses": 0,
+   "misses": 1,
    "regressions": 0,
    "transients": 0,
-   "bits": "1101",
+   "bits": "11010",
    "pages": [
     "/movies/:slug"
    ],
@@ -2123,59 +2545,15 @@
    "state": "open",
    "scope": "",
    "seenRuns": 3,
-   "misses": 0,
+   "misses": 1,
    "regressions": 0,
    "transients": 0,
-   "bits": "1101",
+   "bits": "11010",
    "pages": [
     "/blog"
    ],
    "devices": [
     "mobile"
-   ]
-  },
-  "performance-tbtMs-ea508dbb": {
-   "title": "Total Blocking Time is worse than recommended on a throttled phone",
-   "kind": "performance-tbtMs",
-   "severity": "P3",
-   "firstSeen": "2026-11-08T15:27:26.621Z",
-   "lastSeen": "2026-11-29T11:06:03.622Z",
-   "resolvedAt": null,
-   "state": "open",
-   "scope": "",
-   "seenRuns": 3,
-   "misses": 0,
-   "regressions": 0,
-   "transients": 0,
-   "bits": "1101",
-   "pages": [
-    "/",
-    "/movies/:slug"
-   ],
-   "devices": [
-    "mobile"
-   ]
-  },
-  "tap-target-too-small-7823b132": {
-   "title": "Touch targets below the 24px minimum and crowded by neighbours",
-   "kind": "tap-target-too-small",
-   "severity": "P2",
-   "firstSeen": "2026-11-08T15:27:26.621Z",
-   "lastSeen": "2026-11-29T11:06:03.622Z",
-   "resolvedAt": null,
-   "state": "open",
-   "scope": "",
-   "seenRuns": 4,
-   "misses": 0,
-   "regressions": 0,
-   "transients": 0,
-   "bits": "1111",
-   "pages": [
-    "/"
-   ],
-   "devices": [
-    "mobile-small",
-    "mobile-webkit"
    ]
   },
   "csp-blocked-2c5f9f77": {
@@ -2188,10 +2566,10 @@
    "state": "open",
    "scope": "",
    "seenRuns": 4,
-   "misses": 0,
+   "misses": 1,
    "regressions": 0,
    "transients": 0,
-   "bits": "1111",
+   "bits": "11110",
    "pages": [
     "/",
     "/movies/:slug",
@@ -2210,74 +2588,6 @@
     "mobile",
     "mobile-small",
     "desktop"
-   ]
-  },
-  "tap-target-comfort-bb47ebfc": {
-   "title": "Touch targets under the recommended 44px height",
-   "kind": "tap-target-comfort",
-   "severity": "P3",
-   "firstSeen": "2026-11-08T15:27:26.621Z",
-   "lastSeen": "2026-11-29T11:06:03.622Z",
-   "resolvedAt": null,
-   "state": "open",
-   "scope": "",
-   "seenRuns": 4,
-   "misses": 0,
-   "regressions": 0,
-   "transients": 0,
-   "bits": "1111",
-   "pages": [
-    "/",
-    "/movies/:slug",
-    "/cinemas/:slug",
-    "/guide/:slug",
-    "/movies-by-language",
-    "/about",
-    "/impressum",
-    "/blog",
-    "/english-movies-berlin-today",
-    "/english-movies-berlin",
-    "/ov-kino-berlin",
-    "/omu-kino-berlin"
-   ],
-   "devices": [
-    "mobile",
-    "mobile-small",
-    "mobile-webkit"
-   ]
-  },
-  "small-text-b9ba4810": {
-   "title": "Text smaller than 12px is hard to read on phones",
-   "kind": "small-text",
-   "severity": "P3",
-   "firstSeen": "2026-11-08T15:27:26.621Z",
-   "lastSeen": "2026-11-29T11:06:03.622Z",
-   "resolvedAt": null,
-   "state": "open",
-   "scope": "",
-   "seenRuns": 4,
-   "misses": 0,
-   "regressions": 0,
-   "transients": 0,
-   "bits": "1111",
-   "pages": [
-    "/",
-    "/movies/:slug",
-    "/cinemas/:slug",
-    "/guide/:slug",
-    "/movies-by-language",
-    "/about",
-    "/impressum",
-    "/blog",
-    "/english-movies-berlin-today",
-    "/english-movies-berlin",
-    "/ov-kino-berlin",
-    "/omu-kino-berlin"
-   ],
-   "devices": [
-    "mobile",
-    "mobile-small",
-    "mobile-webkit"
    ]
   },
   "showtime-source-mismatch-030ea2e0": {
@@ -2355,6 +2665,260 @@
    "devices": [
     "mobile"
    ]
+  },
+  "primary-tap-target-small-f53dad21": {
+   "title": "Main call-to-action links are under 44px tall on phones",
+   "kind": "primary-tap-target-small",
+   "severity": "P2",
+   "firstSeen": "2026-11-08T15:27:26.621Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "",
+   "seenRuns": 3,
+   "misses": 0,
+   "regressions": 1,
+   "transients": 0,
+   "bits": "11001",
+   "pages": [
+    "/"
+   ],
+   "devices": [
+    "mobile-small"
+   ]
+  },
+  "performance-tbtMs-ea508dbb": {
+   "title": "Total Blocking Time is worse than recommended on a throttled phone",
+   "kind": "performance-tbtMs",
+   "severity": "P3",
+   "firstSeen": "2026-11-08T15:27:26.621Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "",
+   "seenRuns": 4,
+   "misses": 0,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "11011",
+   "pages": [
+    "/movies/:slug"
+   ],
+   "devices": [
+    "mobile"
+   ]
+  },
+  "tap-target-too-small-7823b132": {
+   "title": "Touch targets below the 24px minimum and crowded by neighbours",
+   "kind": "tap-target-too-small",
+   "severity": "P2",
+   "firstSeen": "2026-11-08T15:27:26.621Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "",
+   "seenRuns": 5,
+   "misses": 0,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "11111",
+   "pages": [
+    "/movies/:slug",
+    "/"
+   ],
+   "devices": [
+    "mobile",
+    "mobile-small",
+    "mobile-webkit"
+   ]
+  },
+  "tap-target-comfort-bb47ebfc": {
+   "title": "Touch targets under the recommended 44px height",
+   "kind": "tap-target-comfort",
+   "severity": "P3",
+   "firstSeen": "2026-11-08T15:27:26.621Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "",
+   "seenRuns": 5,
+   "misses": 0,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "11111",
+   "pages": [
+    "/",
+    "/movies/:slug",
+    "/cinemas/:slug",
+    "/guide/:slug",
+    "/movies-by-language",
+    "/about",
+    "/guide",
+    "/blog",
+    "/english-movies-berlin",
+    "/french-movies-berlin",
+    "/omu-kino-berlin",
+    "/spanish-movies-berlin"
+   ],
+   "devices": [
+    "mobile",
+    "mobile-small",
+    "mobile-webkit"
+   ]
+  },
+  "small-text-b9ba4810": {
+   "title": "Text smaller than 12px is hard to read on phones",
+   "kind": "small-text",
+   "severity": "P3",
+   "firstSeen": "2026-11-08T15:27:26.621Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "",
+   "seenRuns": 5,
+   "misses": 0,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "11111",
+   "pages": [
+    "/",
+    "/movies/:slug",
+    "/cinemas/:slug",
+    "/guide/:slug",
+    "/movies-by-language",
+    "/about",
+    "/impressum",
+    "/guide",
+    "/blog",
+    "/english-movies-berlin",
+    "/french-movies-berlin",
+    "/omu-kino-berlin"
+   ],
+   "devices": [
+    "mobile",
+    "mobile-small",
+    "mobile-webkit"
+   ]
+  },
+  "control-obscured-94e8a7c9": {
+   "title": "Something covers the \"Rollberg, 6 OV screenings\" control, so it cannot be tapped",
+   "kind": "control-obscured",
+   "severity": "P1",
+   "firstSeen": "2026-11-29T15:48:37.376Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "button|rollberg, 6 ov screenings",
+   "seenRuns": 1,
+   "misses": 0,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "1",
+   "pages": [
+    "/"
+   ],
+   "devices": [
+    "mobile"
+   ]
+  },
+  "showtime-source-mismatch-8698c6da": {
+   "title": "Showtime differs from the cinema's site: CineStar Berlin - Tegel",
+   "kind": "showtime-source-mismatch",
+   "severity": "P1",
+   "firstSeen": "2026-11-29T15:48:37.376Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "https://www.cinestar.de/kino-berlin-tegel",
+   "seenRuns": 1,
+   "misses": 0,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "1",
+   "pages": [],
+   "devices": [
+    "mobile"
+   ]
+  },
+  "showtime-source-mismatch-a5243d07": {
+   "title": "Showtime differs from the cinema's site: Tilsiter Lichtspiele",
+   "kind": "showtime-source-mismatch",
+   "severity": "P1",
+   "firstSeen": "2026-11-29T15:48:37.376Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "https://www.tilsiter-lichtspiele.de/programm",
+   "seenRuns": 1,
+   "misses": 0,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "1",
+   "pages": [],
+   "devices": [
+    "mobile"
+   ]
+  },
+  "source-link-broken-2dd72460": {
+   "title": "Cinema website link is dead: Xenon Kino",
+   "kind": "source-link-broken",
+   "severity": "P2",
+   "firstSeen": "2026-11-29T15:48:37.376Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "https://www.xenon-kino.de/programm",
+   "seenRuns": 1,
+   "misses": 0,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "1",
+   "pages": [],
+   "devices": [
+    "mobile"
+   ]
+  },
+  "performance-tbtMs-3a85eea1": {
+   "title": "Total Blocking Time is poor on a throttled phone",
+   "kind": "performance-tbtMs",
+   "severity": "P2",
+   "firstSeen": "2026-11-29T15:48:37.376Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "",
+   "seenRuns": 1,
+   "misses": 0,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "1",
+   "pages": [
+    "/"
+   ],
+   "devices": [
+    "mobile"
+   ]
+  },
+  "performance-lcpMs-fe8c20ab": {
+   "title": "Largest Contentful Paint is worse than recommended on a throttled phone",
+   "kind": "performance-lcpMs",
+   "severity": "P3",
+   "firstSeen": "2026-11-29T15:48:37.376Z",
+   "lastSeen": "2026-11-29T15:48:37.376Z",
+   "resolvedAt": null,
+   "state": "open",
+   "scope": "",
+   "seenRuns": 1,
+   "misses": 0,
+   "regressions": 0,
+   "transients": 0,
+   "bits": "1",
+   "pages": [
+    "/movies/:slug"
+   ],
+   "devices": [
+    "mobile"
+   ]
   }
  },
  "lessons": [
@@ -2397,6 +2961,26 @@
   {
    "text": "Check the full scroll of the cinema and listing pages, since only the top of each was captured.",
    "at": "2026-11-29T11:06:03.622Z"
+  },
+  {
+   "text": "Dismiss or test the cookie banner separately so the next audit can judge the first-visit layout both ways.",
+   "at": "2026-11-29T15:48:37.376Z"
+  },
+  {
+   "text": "Test whether filter and search actions give visible feedback: result counts, loading states and empty states. The PASS actions do not show what changed.",
+   "at": "2026-11-29T15:48:37.376Z"
+  },
+  {
+   "text": "Check the destination of each CTA type (Tickets vs Cinema site) against the user's goal of reaching the correct booking page.",
+   "at": "2026-11-29T15:48:37.376Z"
+  },
+  {
+   "text": "Capture the language-browse page further down and its path to a film, since that goal stalled.",
+   "at": "2026-11-29T15:48:37.376Z"
+  },
+  {
+   "text": "Capture the same state on mobile-small and mobile-webkit so comparisons across devices are possible.",
+   "at": "2026-11-29T15:48:37.376Z"
   }
  ],
  "sources": {
@@ -2417,12 +3001,12 @@
    "useful": 0
   },
   "www.cinemaxx.de": {
-   "attempts": 3,
-   "useful": 2
+   "attempts": 4,
+   "useful": 3
   },
   "www.cinestar.de": {
-   "attempts": 3,
-   "useful": 3
+   "attempts": 4,
+   "useful": 4
   },
   "www.acudkino.de": {
    "attempts": 1,
@@ -2437,8 +3021,8 @@
    "useful": 0
   },
   "www.kino-central.de": {
-   "attempts": 1,
-   "useful": 1
+   "attempts": 2,
+   "useful": 2
   },
   "www.cinemotion-kino.de": {
    "attempts": 1,
@@ -2449,6 +3033,18 @@
    "useful": 0
   },
   "www.alhambra-berlin.de": {
+   "attempts": 1,
+   "useful": 0
+  },
+  "www.wolfberlin.org": {
+   "attempts": 1,
+   "useful": 0
+  },
+  "www.tilsiter-lichtspiele.de": {
+   "attempts": 1,
+   "useful": 1
+  },
+  "www.xenon-kino.de": {
    "attempts": 1,
    "useful": 0
   }
