@@ -19,6 +19,8 @@ export function controlKey(control) {
 }
 
 const REVEALS_MORE = /filter|sort|menu|more\b|options|weitere|mehr\b/i;
+// Closing a sheet only returns to a state already known, so it must not outrank what is inside it.
+const DISMISSES = /^(close|done|cancel|dismiss|schließen|fertig|abbrechen|[×✕✖])(?![a-zà-ÿ])/i;
 const DATE_VALUE = /\d{4}-\d{2}-\d{2}/g;
 const NOISE_PARAMS = /^(utm_|fbclid|gclid|_rsc|ref$|session|sid$|ts$|t$)/i;
 
@@ -63,6 +65,7 @@ export function scoreControl(control, state, {counts = {}, hints = [], hotTempla
   const name = norm(control.name);
   if (hints.some(h => norm(h) === name)) score += 60;
   if (REVEALS_MORE.test(name)) score += 30;
+  if (DISMISSES.test(name)) score -= 90;
   score -= 90 * (tried[key] || 0); // breadth first: a new control beats repeating a known one elsewhere
   if (control.region === 'main' || control.region === 'dialog') score += 25;
   if (control.region === 'footer') score -= 30;

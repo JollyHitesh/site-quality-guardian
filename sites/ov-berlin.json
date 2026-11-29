@@ -70,9 +70,7 @@
       ],
       "safeButtons": [
         "Filters",
-        "View: list",
-        "Done",
-        "Close filters"
+        "View: list"
       ]
     }
   },

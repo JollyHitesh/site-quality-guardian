@@ -118,3 +118,15 @@ test('changed query parameters are identified', () => {
   assert.deepEqual(changedParams('https://x.test/?a=1', 'https://x.test/?a=2&b=3').sort(), ['a', 'b']);
   assert.deepEqual(changedParams('https://x.test/', 'https://x.test/'), []);
 });
+
+test('inside an open sheet, a filter seen in past runs beats a never-tried close button', async () => {
+  const {scoreControl} = await import('../src/explorer.mjs');
+  const sheet = {depth: 1};
+  const ctx = {counts: {'mobile|button|tonight': 3}, hints: ['Tonight'], device: 'mobile'};
+  const key = c => scoreControl(c, sheet, ctx);
+  const tonight = control('Tonight', {region: 'dialog', pressed: false});
+  for (const name of ['Close filters', 'Done', 'Cancel', 'Schließen', '×']) {
+    assert.ok(key(tonight) > key(control(name, {region: 'dialog'})), `${name} should rank below Tonight`);
+  }
+  assert.ok(key(control('Closest cinemas')) > key(control('Close')), 'only whole words dismiss');
+});
